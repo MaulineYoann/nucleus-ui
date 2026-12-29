@@ -5,7 +5,10 @@
     "declarationMap": false,
     "incremental": true,
     "noEmit": true,
-    "paths": { "@/*": ["./*"] },
+    "paths": {
+      "@/*": ["./*"],
+      "@nucleus-ui/react": ["../../packages/react/src/index.ts"]
+    },
     "plugins": [{ "name": "next" }],
     "sourceMap": false
   },
