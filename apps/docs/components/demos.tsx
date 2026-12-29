@@ -2,7 +2,7 @@
 
 import { Avatar, Button, Collapsible, Input, Textarea } from '@nucleus-ui/react'
 import { ChevronDown } from 'lucide-react'
-import { useState, type FormEvent } from 'react'
+import { useState, type ChangeEvent, type FormEvent } from 'react'
 
 export function HeroSpecimen() {
   const [saved, setSaved] = useState(false)
@@ -140,7 +140,7 @@ function InputDemo() {
           value={email}
           invalid={invalid}
           aria-describedby={invalid ? 'demo-email-error' : 'demo-email-help'}
-          onChange={(event) => setEmail(event.target.value)}
+          onChange={(event: ChangeEvent<HTMLInputElement>) => setEmail(event.target.value)}
           onBlur={() => setTouched(true)}
         />
         {invalid ? (
@@ -183,7 +183,7 @@ function TextareaDemo() {
           className="textarea"
           value={message}
           aria-describedby="demo-message-help"
-          onChange={(event) => setMessage(event.target.value)}
+          onChange={(event: ChangeEvent<HTMLTextAreaElement>) => setMessage(event.target.value)}
         />
         <p className="help" id="demo-message-help">
           {message.length} / {max} caractères. Le compteur est relié au champ par aria-describedby.
