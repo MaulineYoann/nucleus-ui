@@ -10,7 +10,7 @@ Ne jamais écrire « accessible par défaut » sans préciser ce qui est fourni 
 
 ## Responsabilités
 
-| Sujet | NOVA UI | Intégrateur |
+| Sujet | Nucleus UI | Intégrateur |
 |---|---|---|
 | Rôles et états | Fournis quand nécessaires | Ne pas les contredire |
 | Clavier | Patterns implémentés et testés | Ne pas intercepter les touches sans raison |

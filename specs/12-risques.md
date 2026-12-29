@@ -53,7 +53,7 @@ Le marché a déjà des primitives solides. Mitigation : documentation exemplair
 
 ### Nom déjà pris ou générique
 
-`nova-ui` non scoped existe déjà. Le scope doit être vérifié. Mitigation : sécuriser avant branding, garder un nom de rechange.
+`nucleus-ui` non scoped existe déjà. Le scope doit être vérifié. Mitigation : sécuriser avant branding, garder un nom de rechange.
 
 ### Adoption faible
 
@@ -91,7 +91,7 @@ Mitigation : choix écrits, matrice navigateur, limites documentées, majeures p
 | ESM only | Utilisateurs réels bloqués |
 | Zéro dépendance runtime | Positionnement ou focus trop fragiles |
 | React 18 + 19 | Coût de matrice supérieur au bénéfice |
-| Nom NOVA UI | Scope, marque ou confusion |
+| Nom Nucleus UI | Scope, marque ou confusion |
 
 ## Risque principal
 

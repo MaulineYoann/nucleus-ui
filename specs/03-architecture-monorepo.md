@@ -3,7 +3,7 @@
 ## Structure recommandée
 
 ```text
-nova-ui/
+nucleus-ui/
 ├── apps/
 │   ├── docs/                  # Site Next.js public
 │   └── consumer-test/         # App externe de vérification du package construit
@@ -39,7 +39,7 @@ Seul package publiable en V1. Il contient le code, les types, les tests de compo
 
 ### `apps/docs`
 
-Site Next.js. Il consomme `@nova-ui/react` comme un utilisateur, via le workspace en développement et via le tarball en vérification de release. Les styles Modern Product vivent ici, jamais dans le package.
+Site Next.js. Il consomme `@nucleus-ui/react` comme un utilisateur, via le workspace en développement et via le tarball en vérification de release. Les styles Modern Product vivent ici, jamais dans le package.
 
 ### `apps/consumer-test`
 
@@ -87,7 +87,7 @@ Règles :
 - `src/index.ts` est la seule porte publique principale.
 - Aucun export d’implémentation interne, de primitive non documentée ou de helper accidentel.
 - Les types publics sont exportés avec `export type`.
-- Des entry points secondaires par composant peuvent être ajoutés si le tree-shaking l’exige, par exemple `@nova-ui/react/button`. Ils doivent alors être testés comme des produits.
+- Des entry points secondaires par composant peuvent être ajoutés si le tree-shaking l’exige, par exemple `@nucleus-ui/react/button`. Ils doivent alors être testés comme des produits.
 - Tout nouvel export public exige documentation, test et changeset.
 
 ## Règles d’import

@@ -2,9 +2,9 @@
 
 ## Nom et disponibilité
 
-Nom envisagé : `@nova-ui/react`.
+Nom envisagé : `@nucleus-ui/react`.
 
-Vérification du 29 décembre 2026 : `npm view @nova-ui/react` retourne 404. Le package scoped n’était donc pas publié à cette date. Cela ne réserve ni le scope, ni l’organisation, ni la marque. Le package non scoped `nova-ui` existe déjà en version 0.8.0.
+Vérification du 29 décembre 2026 : `npm view @nucleus-ui/react` retourne 404. Le package scoped n’était donc pas publié à cette date. Cela ne réserve ni le scope, ni l’organisation, ni la marque. Le package non scoped `nucleus-ui` existe déjà en version 0.0.0.
 
 Avant publication : créer ou vérifier l’organisation npm, activer l’authentification à deux facteurs, limiter les droits de publication, vérifier GitHub et faire une recherche de marque minimale.
 
@@ -12,7 +12,7 @@ Avant publication : créer ou vérifier l’organisation npm, activer l’authen
 
 ```json
 {
-  "name": "@nova-ui/react",
+  "name": "@nucleus-ui/react",
   "version": "0.1.0",
   "license": "MIT",
   "type": "module",

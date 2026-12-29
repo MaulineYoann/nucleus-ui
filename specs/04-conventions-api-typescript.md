@@ -44,7 +44,7 @@ Les props inconnues ne doivent pas être propagées aveuglément vers le DOM. Le
 
 ## className et style
 
-Tous les éléments rendus acceptent `className` et `style`, sauf raison documentée. NOVA UI ne fusionne pas de classes utilitaires et ne dépend d’aucun système CSS. Aucune classe interne obligatoire ne doit être nécessaire au fonctionnement.
+Tous les éléments rendus acceptent `className` et `style`, sauf raison documentée. Nucleus UI ne fusionne pas de classes utilitaires et ne dépend d’aucun système CSS. Aucune classe interne obligatoire ne doit être nécessaire au fonctionnement.
 
 ## Refs
 
@@ -112,7 +112,7 @@ Les overlays utilisent un portail vers `document.body` par défaut, avec contene
 
 ## Animations
 
-NOVA UI expose `data-state` pour permettre les animations CSS de l’appelant. Aucune animation obligatoire. Si un composant reste monté pendant une sortie, ce comportement doit être explicite, testé et compatible avec `prefers-reduced-motion` côté exemples.
+Nucleus UI expose `data-state` pour permettre les animations CSS de l’appelant. Aucune animation obligatoire. Si un composant reste monté pendant une sortie, ce comportement doit être explicite, testé et compatible avec `prefers-reduced-motion` côté exemples.
 
 En V1, éviter une primitive Presence complexe sauf si Dialog et Popover la demandent réellement. Une animation d’entrée simple via CSS suffit souvent.
 

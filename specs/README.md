@@ -1,4 +1,4 @@
-# NOVA UI — Dossier de spécifications
+# Nucleus UI — Dossier de spécifications
 
 Version du dossier : 0.1 — 29 décembre 2026  
 Statut : conception, aucun code de bibliothèque écrit à ce stade.  
@@ -22,13 +22,13 @@ Objet : bibliothèque React headless, accessible, composable et type-safe, publi
 
 ## Résumé exécutif
 
-NOVA UI ne vend pas un look. Elle vend des comportements difficiles à refaire correctement : clavier, focus, états, sémantique, formulaires, overlays et API prévisibles. Le développeur garde la main sur le design.
+Nucleus UI ne vend pas un look. Elle vend des comportements difficiles à refaire correctement : clavier, focus, états, sémantique, formulaires, overlays et API prévisibles. Le développeur garde la main sur le design.
 
 Trois avertissements dès le départ :
 
 - **15 composants « aboutis » ne sont pas une petite V1.** Select, Dialog, Popover et Tooltip concentrent l’essentiel du risque. La roadmap impose donc alpha, bêta, puis 1.0. Publier tôt ne veut pas dire promettre stable tôt.
 - **Headless ne veut pas dire zéro décision visuelle dans la documentation.** Les exemples doivent être beaux et accessibles, mais aucun CSS ne doit fuiter dans le package.
-- **Le nom n’est pas sécurisé.** Vérification du 29 décembre 2026 : `npm view @nova-ui/react` retourne 404, donc ce package scoped n’était pas publié à cette date. Cela ne garantit ni la disponibilité de l’organisation npm `nova-ui`, ni l’absence de marque ou de projet homonyme. Le package non scoped `nova-ui` existe déjà en version 0.8.0. Avant tout branding public, créer ou vérifier l’organisation npm et faire une recherche de marque minimale.
+- **Le nom n’est pas sécurisé.** Vérification du 29 décembre 2026 : `npm view @nucleus-ui/react` retourne 404, donc ce package scoped n’était pas publié à cette date. Cela ne garantit ni la disponibilité de l’organisation npm `nucleus-ui`, ni l’absence de marque ou de projet homonyme. Le package non scoped `nucleus-ui` existe déjà en version 0.0.0. Avant tout branding public, créer ou vérifier l’organisation npm et faire une recherche de marque minimale.
 
 ## Versions vérifiées
 

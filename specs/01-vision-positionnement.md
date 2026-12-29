@@ -2,7 +2,7 @@
 
 ## Vision
 
-NOVA UI fournit les comportements d’interface que les développeurs refont mal sous pression : focus, clavier, états, overlays, formulaires, sémantique et API composables. Le design reste au produit qui l’utilise.
+Nucleus UI fournit les comportements d’interface que les développeurs refont mal sous pression : focus, clavier, états, overlays, formulaires, sémantique et API composables. Le design reste au produit qui l’utilise.
 
 La promesse n’est pas « de beaux composants ». La promesse est : **branche ton design, garde un comportement correct**.
 
@@ -21,7 +21,7 @@ Non-cibles V1 :
 
 ## Positionnement
 
-| Axe | NOVA UI | Ce que ce n’est pas |
+| Axe | Nucleus UI | Ce que ce n’est pas |
 |---|---|---|
 | Style | Headless, aucun CSS imposé | Thème, tokens obligatoires, Tailwind requis |
 | API | Composable, explicite, type-safe | Props géantes qui cachent la structure |
@@ -32,7 +32,7 @@ Non-cibles V1 :
 
 ## Différenciation honnête
 
-Le marché a déjà des primitives excellentes. NOVA UI ne doit pas prétendre inventer le headless. Sa valeur peut venir de :
+Le marché a déjà des primitives excellentes. Nucleus UI ne doit pas prétendre inventer le headless. Sa valeur peut venir de :
 
 - une API très lisible en français dans la documentation, avec exemples sobres ;
 - des fiches d’accessibilité et de clavier exemplaires ;
@@ -40,7 +40,7 @@ Le marché a déjà des primitives excellentes. NOVA UI ne doit pas prétendre i
 - une maintenance transparente, un changelog propre, des décisions documentées ;
 - une intégration pensée pour les formulaires réels, pas seulement les démos.
 
-Si ces points ne sont pas tenus, NOVA UI devient un clone de plus. Le projet doit donc investir autant dans la preuve, tests et doc, que dans les composants.
+Si ces points ne sont pas tenus, Nucleus UI devient un clone de plus. Le projet doit donc investir autant dans la preuve, tests et doc, que dans les composants.
 
 ## Principes produit
 
@@ -75,4 +75,4 @@ Bêta :
 
 ## Risque de positionnement
 
-Le plus gros risque n’est pas technique : c’est de construire une librairie générique sans raison d’exister. Chaque composant doit donc répondre à une question simple : qu’est-ce que NOVA UI fait mieux, plus clairement ou plus honnêtement que l’alternative évidente, y compris le HTML natif ?
+Le plus gros risque n’est pas technique : c’est de construire une librairie générique sans raison d’exister. Chaque composant doit donc répondre à une question simple : qu’est-ce que Nucleus UI fait mieux, plus clairement ou plus honnêtement que l’alternative évidente, y compris le HTML natif ?

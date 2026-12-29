@@ -25,7 +25,7 @@ Le muted `#85899A` doit être vérifié en contraste selon taille et fond. S’i
 
 ## Structure du site
 
-- Header : logo NOVA UI, Documentation, GitHub, npm, changement de thème.
+- Header : logo Nucleus UI, Documentation, GitHub, npm, changement de thème.
 - Sidebar : Foundations, Components, Hooks, Utilities, Guides.
 - Foundations : installation, principes headless, accessibilité, formulaires, styling, SSR, migration.
 - Components : une page par composant.
@@ -62,7 +62,7 @@ Les exemples doivent respecter contraste, focus visible, cibles tactiles et redu
 
 ## Contenu et ton
 
-Français clair, direct, sans jargon inutile. L’API reste en anglais. Les pages expliquent les compromis : quand utiliser le natif, quand éviter un composant, ce que NOVA UI ne fait pas.
+Français clair, direct, sans jargon inutile. L’API reste en anglais. Les pages expliquent les compromis : quand utiliser le natif, quand éviter un composant, ce que Nucleus UI ne fait pas.
 
 Éviter les promesses marketing : « accessible par défaut », « production-ready » sans preuve, « léger » sans chiffres.
 

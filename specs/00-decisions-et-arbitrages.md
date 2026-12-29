@@ -1,6 +1,6 @@
 # Décisions et arbitrages
 
-Chaque décision suit le même format : choix recommandé, pourquoi, problème résolu, alternatives, compromis, condition de révision. Décisions validées par Yoann le 29 décembre 2026 : recommandations appliquées, phasage alpha/bêta/1.0 accepté, Select custom limité conservé, ESM only confirmé, zéro dépendance runtime confirmé, licence MIT et contributions ouvertes dès l’alpha. Seul le nom public reste provisoire et pourra changer.
+Chaque décision suit le même format : choix recommandé, pourquoi, problème résolu, alternatives, compromis, condition de révision. Décisions validées par Yoann le 29 décembre 2026 : recommandations appliquées, phasage alpha/bêta/1.0 accepté, Select custom limité conservé, ESM only confirmé, zéro dépendance runtime confirmé, licence MIT et contributions ouvertes dès l’alpha. Le nom public Nucleus UI a été choisi le 29 décembre 2026, en remplacement de NOVA UI.
 
 ## D1. Turborepo dès le départ
 
@@ -60,7 +60,7 @@ Règle dure : `as` ne doit jamais permettre de rendre un contrôle interactif da
 
 ## D6. Package unique ou packages par composant
 
-**Recommandation : package unique `@nova-ui/react` en V1, avec entry points secondaires si le tree-shaking l’exige.**
+**Recommandation : package unique `@nucleus-ui/react` en V1, avec entry points secondaires si le tree-shaking l’exige.**
 
 - Pourquoi : installation simple, version unique, documentation simple, maintenance solo réaliste.
 - Problème résolu : éviter de gérer 15 versions, 15 changelogs et des dépendances croisées dès le départ.
@@ -88,7 +88,7 @@ Règle dure : `as` ne doit jamais permettre de rendre un contrôle interactif da
 - Compromis : sans moteur de positionnement, Popover, Tooltip et Select doivent limiter leurs promesses : placements simples, flip basique si faisable, pas de gestion parfaite des collisions.
 - Révision : si les bugs de position deviennent le premier sujet d’issues, adopter une micro-dépendance éprouvée plutôt que réinventer Floating UI.
 
-Le z-index appartient à l’application. NOVA UI expose des `data-state` et des classes via `className`, pas une échelle visuelle imposée.
+Le z-index appartient à l’application. Nucleus UI expose des `data-state` et des classes via `className`, pas une échelle visuelle imposée.
 
 ## D9. Zéro dépendance runtime ou micro-dépendances
 
@@ -122,13 +122,13 @@ Détail de matrice dans [Tests et qualité](07-tests-qualite.md).
 - Compromis : discipline de changeset sur chaque PR publique. C’est une contrainte utile.
 - Révision : si le projet reste mono-package et que Changesets gêne plus qu’il n’aide, un processus manuel documenté peut suffire jusqu’à la 1.0. Mais il faut alors garder le même niveau de changelog.
 
-## D12. Nom NOVA UI et scope npm — Provisoire, changement possible
+## D12. Nom Nucleus UI et scope npm — Choisi, scope à sécuriser
 
 **Recommandation : ne pas graver le nom avant vérification organisation npm, GitHub, domaine éventuel et marque.**
 
-- Fait vérifié le 29 décembre 2026 : `@nova-ui/react` retourne 404 sur npm ; `nova-ui` non scoped existe déjà en 0.8.0.
-- Problème : un 404 de package ne réserve rien. L’organisation `@nova-ui` peut être prise, inactive ou contestable. Le nom est aussi générique, donc collisions probables.
-- Alternatives : nom plus distinctif, scope personnel au début puis migration, nom de code interne NOVA UI et nom public différent.
+- Fait vérifié le 29 décembre 2026 : `@nucleus-ui/react` retourne 404 sur npm ; `nucleus-ui` non scoped existe déjà en 0.0.0.
+- Problème : un 404 de package ne réserve rien. L’organisation `@nucleus-ui` peut être prise, inactive ou contestable. Le nom est aussi générique, donc collisions probables.
+- Alternatives : nom plus distinctif, scope personnel au début puis migration, nom de code interne Nucleus UI et nom public différent.
 - Compromis : changer de nom avant alpha coûte peu. Après adoption, c’est une migration.
 - Révision : décision immédiate avant création du repo public et de la doc brandée.
 
@@ -154,7 +154,7 @@ Détail de matrice dans [Tests et qualité](07-tests-qualite.md).
 
 ## Arbitrages validés par Yoann le 29 décembre 2026
 
-1. Nom NOVA UI provisoire : changement possible avant alpha publique, scope npm à sécuriser ou remplacer.
+1. Nom Nucleus UI choisi le 29 décembre 2026, en remplacement de NOVA UI. Scope npm à sécuriser avant alpha publique.
 2. Phasage alpha, bêta, 1.0 accepté.
 3. Select custom limité conservé, avec sortie de la 1.0 si les tests accessibilité et lecteur d’écran échouent.
 4. ESM only confirmé.
