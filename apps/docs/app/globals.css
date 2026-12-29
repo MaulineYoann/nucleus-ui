@@ -16,9 +16,9 @@
   --danger-soft: #fdf0ee;
   --code-bg: #141627;
   --code-ink: #e8eaf6;
-  --radius: 14px;
+  --radius: 12px;
   --radius-sm: 10px;
-  --shadow: 0 18px 45px rgba(23, 25, 35, 0.09);
+  --shadow: 0 24px 60px rgba(23, 25, 35, 0.14);
   --font: Inter, ui-sans-system, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
 }
@@ -1036,6 +1036,405 @@ td .type {
   flex-wrap: wrap;
 }
 
+/* ============================================================
+   Design v2 — laboratoire éditorial (UI Pro Max)
+   Point de vue : un dossier technique vivant. Grille réglée,
+   annotations mono, typographie massive, specimen étiqueté.
+   Dispositif mémorable : l'index numéroté + les filets.
+   ============================================================ */
+
+/* Header : filet franc, marque plus typographique */
+.site-header {
+  border-bottom: 2px solid var(--ink);
+}
+.brand {
+  font-size: 1.18rem;
+  letter-spacing: -0.035em;
+}
+.brand-mark {
+  border-radius: 4px;
+  width: 34px;
+  height: 34px;
+  font-size: 1.05rem;
+}
+.header-nav a {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Hero : statement massif, specimen en pièce de laboratoire */
+.hero {
+  background:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 72px 72px;
+  border-bottom: 2px solid var(--ink);
+}
+.hero-inner {
+  padding: 88px 24px 76px;
+  gap: 64px;
+  align-items: end;
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+  margin-bottom: 34px;
+}
+.hero-meta strong {
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+.hero h1 {
+  font-size: clamp(3.1rem, 6.4vw, 5.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  font-weight: 850;
+}
+.hero h1 .accent {
+  color: var(--accent-ink);
+  box-shadow: inset 0 -0.32em 0 var(--accent-soft);
+}
+.hero-lede {
+  font-size: 1.22rem;
+  line-height: 1.55;
+  max-width: 36rem;
+}
+.hero-note {
+  border-left: 3px solid var(--accent);
+  padding-left: 14px;
+  max-width: 34rem;
+}
+.btn {
+  border-radius: 6px;
+  font-weight: 700;
+  padding: 13px 24px;
+}
+.btn-primary {
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.btn-primary:hover {
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.btn-secondary {
+  box-shadow: 4px 4px 0 var(--line-strong);
+}
+.btn-secondary:hover {
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.specimen {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow:
+    10px 10px 0 var(--accent-soft),
+    var(--shadow);
+}
+.specimen-head {
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+}
+.specimen-head .dot {
+  background: var(--faint);
+}
+.specimen-head .dot:first-child {
+  background: var(--accent);
+}
+.specimen-label {
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+.specimen-foot {
+  border-top: 2px solid var(--ink);
+}
+
+/* Sections : rythme varié, filets, numéros en marge */
+.section {
+  padding: 88px 0;
+}
+.section-head {
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 18px;
+}
+.section-num {
+  font-size: 0.8rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 4px 12px;
+  color: var(--ink);
+  background: var(--surface);
+}
+.section h2,
+.docs-main h2 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  letter-spacing: -0.035em;
+  font-weight: 830;
+}
+.section-lede {
+  font-size: 1.12rem;
+  margin-bottom: 48px;
+}
+
+/* Preuves : bande encre inversée, chiffres massifs */
+.section-ink {
+  background: var(--ink);
+  color: var(--bg);
+  border-bottom: 0;
+}
+.section-ink .section-num {
+  background: transparent;
+  border-color: var(--bg);
+  color: var(--bg);
+}
+.section-ink .section-lede {
+  color: color-mix(in srgb, var(--bg) 72%, transparent);
+}
+.section-ink .proof-strip {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--bg) 30%, transparent);
+  border-radius: 8px;
+}
+.section-ink .proof-strip > div {
+  border-left-color: color-mix(in srgb, var(--bg) 30%, transparent);
+  padding: 30px 28px;
+}
+.section-ink .proof-value {
+  font-size: clamp(2.6rem, 4.5vw, 3.8rem);
+  letter-spacing: -0.04em;
+}
+.section-ink .proof-label {
+  color: color-mix(in srgb, var(--bg) 68%, transparent);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+[data-theme='dark'] .section-ink {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+[data-theme='dark'] .section-ink .section-num {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+[data-theme='dark'] .section-ink .section-lede,
+[data-theme='dark'] .section-ink .proof-label {
+  color: var(--muted);
+}
+[data-theme='dark'] .section-ink .proof-strip {
+  border-color: var(--line-strong);
+}
+[data-theme='dark'] .section-ink .proof-strip > div {
+  border-left-color: var(--line-strong);
+}
+
+/* Principes : index éditorial, numéros géants */
+.principles {
+  border-top: 2px solid var(--ink);
+}
+.principle {
+  grid-template-columns: 110px 320px minmax(0, 1fr);
+  padding: 34px 4px;
+}
+.principle-num {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--accent-soft);
+  -webkit-text-stroke: 1.5px var(--accent-ink);
+  line-height: 1;
+}
+.principle h3 {
+  font-size: 1.3rem;
+  letter-spacing: -0.025em;
+}
+.principle p {
+  font-size: 1.02rem;
+}
+
+/* Composants : index massif, survol qui déplace */
+.component-list {
+  border-top: 2px solid var(--ink);
+}
+.component-row {
+  grid-template-columns: 64px 280px minmax(0, 1fr) auto;
+  padding: 30px 8px;
+  transition:
+    background 0.15s ease,
+    padding-left 0.15s ease;
+}
+.component-row:hover {
+  background: var(--surface);
+  padding-left: 20px;
+}
+.component-index {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--faint);
+  font-weight: 700;
+}
+.component-name {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  letter-spacing: -0.035em;
+  font-weight: 820;
+}
+.component-tagline {
+  font-size: 1.02rem;
+  max-width: 34rem;
+}
+.component-arrow {
+  transition:
+    transform 0.15s ease,
+    color 0.15s ease;
+}
+.component-row:hover .component-arrow {
+  transform: translateX(6px);
+}
+.planned-chip {
+  border-radius: 6px;
+}
+
+/* Installation : fond grille, code en pièce centrale */
+.section-install {
+  background:
+    linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+.code-block {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 8px 8px 0 var(--accent-soft);
+}
+.callout {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 8px 8px 0 var(--accent-soft);
+}
+.callout strong {
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+/* Pages composants : titre massif, démo encadrée comme specimen */
+.docs-main h1 {
+  font-size: clamp(3rem, 6vw, 4.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  font-weight: 850;
+}
+.page-tagline {
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  letter-spacing: -0.025em;
+}
+.page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  margin: 28px 0 40px;
+}
+.page-meta strong {
+  color: var(--accent-ink);
+}
+.demo {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 10px 10px 0 var(--accent-soft);
+}
+.demo-stage {
+  padding: 44px;
+  background-size: 22px 22px;
+}
+.demo-note {
+  border-top: 2px solid var(--ink);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+}
+.docs-section {
+  margin-top: 68px;
+  counter-increment: docsection;
+}
+.docs-main {
+  counter-reset: docsection;
+}
+.docs-section > h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+.docs-section > h2::before {
+  content: counter(docsection, decimal-leading-zero);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 3px 11px;
+  letter-spacing: 0.05em;
+}
+.table-wrap,
+.use-card {
+  border-radius: 8px;
+}
+.use-card {
+  border-top: 4px solid var(--ink);
+}
+.use-card.good {
+  border-top-color: var(--mint);
+}
+.use-card.bad {
+  border-top-color: var(--danger);
+}
+.sidebar h2 {
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+.sidebar a {
+  border-radius: 6px;
+  font-weight: 650;
+}
+.sidebar a[aria-current='page'] {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+/* Footer : wordmark massif */
+.site-footer {
+  border-top: 2px solid var(--ink);
+  padding: 56px 0 48px;
+  overflow: hidden;
+}
+.footer-wordmark {
+  font-size: clamp(3.4rem, 10vw, 8.5rem);
+  font-weight: 880;
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+  margin: 0 0 36px;
+}
+.footer-wordmark em {
+  color: var(--accent-ink);
+  font-style: normal;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 980px) {
   .hero-inner {
@@ -1055,7 +1454,19 @@ td .type {
     border-left: 0;
   }
   .principle {
-    grid-template-columns: 44px 1fr;
+    grid-template-columns: 64px 1fr;
+  }
+  .principle-num {
+    font-size: 1.7rem;
+  }
+  .component-row {
+    grid-template-columns: 44px 1fr auto;
+  }
+  .component-tagline {
+    grid-column: 2 / -1;
+  }
+  .hero-inner {
+    align-items: start;
   }
   .principle p {
     grid-column: 2;
@@ -1108,11 +1519,27 @@ td .type {
     display: none;
   }
   .component-row {
-    grid-template-columns: 1fr auto;
-    gap: 8px 16px;
+    grid-template-columns: 36px 1fr auto;
+    gap: 8px 14px;
+    padding: 24px 4px;
+  }
+  .component-row:hover {
+    padding-left: 10px;
   }
   .component-tagline {
-    grid-column: 1 / -1;
+    grid-column: 2 / -1;
+  }
+  .hero h1 {
+    font-size: clamp(2.7rem, 13vw, 3.4rem);
+  }
+  .specimen {
+    box-shadow: 6px 6px 0 var(--accent-soft);
+  }
+  .demo {
+    box-shadow: 6px 6px 0 var(--accent-soft);
+  }
+  .demo-stage {
+    padding: 28px 18px;
   }
   .use-grid {
     grid-template-columns: 1fr;

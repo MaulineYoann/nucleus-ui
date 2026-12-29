@@ -53,7 +53,15 @@ export default function HomePage() {
       <section className="hero">
         <div className="hero-inner">
           <div>
-            <p className="eyebrow">Bibliothèque React headless · Alpha</p>
+            <p className="hero-meta">
+              <span>
+                <strong>Alpha</strong> · 5 / 15 composants
+              </span>
+              <span>React 18 + 19</span>
+              <span>0 dépendance runtime</span>
+              <span>MIT</span>
+            </p>
+            <p className="eyebrow">Bibliothèque React headless</p>
             <h1>
               Branche ton design.
               <br />
@@ -86,7 +94,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="preuves">
+      <section className="section section-ink" aria-labelledby="preuves">
         <div className="wrap">
           <div className="section-head">
             <span className="section-num">01</span>
@@ -151,12 +159,13 @@ export default function HomePage() {
             limites alpha. Essayez-les au clavier, c’est fait pour.
           </p>
           <div className="component-list">
-            {components.map((component) => (
+            {components.map((component, index) => (
               <Link
                 key={component.slug}
                 href={`/components/${component.slug}`}
                 className="component-row"
               >
+                <span className="component-index">{String(index + 1).padStart(2, '0')}</span>
                 <span className="component-name">
                   {component.name} <span className="alpha-tag">{component.status}</span>
                 </span>
@@ -178,7 +187,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section" id="installation" aria-labelledby="installation-titre">
+      <section
+        className="section section-install"
+        id="installation"
+        aria-labelledby="installation-titre"
+      >
         <div className="wrap">
           <div className="section-head">
             <span className="section-num">04</span>
