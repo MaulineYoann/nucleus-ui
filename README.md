@@ -1,10 +1,10 @@
-# NOVA UI
+# Nucleus UI
 
 Accessible headless React components, composable and type-safe. No styles imposed.
 
-> Status: specification phase. The public name is provisional and may change before the first alpha release.
+> Status: specification phase. Renamed from NOVA UI to Nucleus UI on 2026-12-29, before the first alpha release.
 
-NOVA UI is an open source React component library focused on behavior, accessibility, composition and TypeScript safety. It does not impose a visual design system or a CSS framework. You bring your own styles.
+Nucleus UI is an open source React component library focused on behavior, accessibility, composition and TypeScript safety. It does not impose a visual design system or a CSS framework. You bring your own styles.
 
 ## Principles
 

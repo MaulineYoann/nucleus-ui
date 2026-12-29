@@ -1,6 +1,6 @@
-# Contributing to NOVA UI
+# Contributing to Nucleus UI
 
-Thanks for your interest in NOVA UI. Contributions are welcome from the alpha phase.
+Thanks for your interest in Nucleus UI. Contributions are welcome from the alpha phase.
 
 ## Before you start
 
