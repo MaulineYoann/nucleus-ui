@@ -5,7 +5,9 @@ import jsxA11y from 'eslint-plugin-jsx-a11y'
 import tseslint from 'typescript-eslint'
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/coverage/**', 'specs/**'] },
+  {
+    ignores: ['**/dist/**', '**/coverage/**', '**/.next/**', 'specs/**', 'apps/docs/next-env.d.ts'],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

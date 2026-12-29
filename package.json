@@ -8,12 +8,17 @@
     "node": ">=20"
   },
   "scripts": {
-    "build": "pnpm --filter @nucleus-ui/react build",
-    "typecheck": "pnpm --filter @nucleus-ui/react typecheck",
+    "build": "pnpm --filter @nucleus-ui/react build && pnpm --filter @nucleus-ui/docs build",
+    "typecheck": "pnpm --filter @nucleus-ui/react typecheck && pnpm --filter @nucleus-ui/docs typecheck",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "test": "pnpm --filter @nucleus-ui/react test"
+    "test": "pnpm --filter @nucleus-ui/react test",
+    "build:package": "pnpm --filter @nucleus-ui/react build",
+    "build:docs": "pnpm --filter @nucleus-ui/react build && pnpm --filter @nucleus-ui/docs build",
+    "docs:dev": "pnpm --filter @nucleus-ui/react build && pnpm --filter @nucleus-ui/docs dev",
+    "docs:build": "pnpm --filter @nucleus-ui/react build && pnpm --filter @nucleus-ui/docs build",
+    "docs:start": "pnpm --filter @nucleus-ui/docs start"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

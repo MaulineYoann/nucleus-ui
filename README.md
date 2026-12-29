@@ -62,11 +62,15 @@ Style everything with your own CSS, Tailwind, or design system through `classNam
 
 ```text
 nucleus-ui/
+  apps/
+    docs/           Next.js documentation and live component demos
   packages/
     react/          @nucleus-ui/react — the component library
   specs/            Full design dossier (vision, architecture, accessibility, tests…)
   .github/          CI workflow
 ```
+
+The documentation site lives in [`apps/docs`](./apps/docs): a landing page plus one interactive page per implemented component, with copyable code, props, keyboard behaviour, accessibility notes and alpha limits. It consumes `@nucleus-ui/react` from the workspace. It is not deployed online yet.
 
 The full specification dossier lives in [`specs/`](./specs/README.md): vision, monorepo architecture, API and TypeScript conventions, accessibility strategy, component sheets, testing, documentation, npm distribution, CI/CD, roadmap and risks.
 
@@ -79,7 +83,9 @@ pnpm install
 pnpm lint
 pnpm typecheck
 pnpm test
-pnpm build
+pnpm build        # builds the package, then the documentation site
+pnpm docs:dev     # builds the package, then starts the docs locally
+pnpm docs:build   # production build of the documentation site
 ```
 
 ## Roadmap
@@ -88,7 +94,7 @@ pnpm build
 2. Accordion and Tabs.
 3. Tooltip, Popover, Dialog, AlertDialog.
 4. Limited Select, last and only if accessibility tests hold.
-5. Consumer test on the packed tarball, React 18/19 CI matrix, Changesets, Next.js documentation site.
+5. Consumer test on the packed tarball, React 18/19 CI matrix, Changesets, deploy the documentation site.
 6. Alpha, then beta, then 1.0 with 15 components. The npm scope `@nucleus-ui` still needs to be secured before the public alpha.
 
 ## Contributing

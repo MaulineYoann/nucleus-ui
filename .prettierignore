@@ -5,3 +5,5 @@ LICENSE
 pnpm-lock.yaml
 dist
 coverage
+**/.next
+apps/docs/next-env.d.ts
