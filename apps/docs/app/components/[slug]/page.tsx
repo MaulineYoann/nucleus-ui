@@ -39,6 +39,16 @@ export default async function ComponentPage({ params }: { params: Promise<{ slug
         {doc.name} <span className="alpha-tag">{doc.status}</span>
       </h1>
       <p className="page-tagline">{doc.tagline}</p>
+      <p className="page-meta">
+        <span>
+          Statut <strong>{doc.status}</strong>
+        </span>
+        <span>
+          Index {String(index + 1).padStart(2, '0')} / {String(components.length).padStart(2, '0')}
+        </span>
+        <span>Headless · aucun style imposé</span>
+        <span>WCAG 2.2 AA visé</span>
+      </p>
       <p className="page-description">{doc.description}</p>
 
       <section aria-labelledby="demo-titre">
