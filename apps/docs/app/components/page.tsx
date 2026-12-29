@@ -16,6 +16,14 @@ export default function ComponentsPage() {
         <Link href="/">Accueil</Link> / Composants
       </p>
       <h1>Composants</h1>
+      <p className="page-meta">
+        <span>
+          <strong>5 implémentés</strong> / 15 prévus 1.0
+        </span>
+        <span>Démos réelles</span>
+        <span>Code copiable</span>
+        <span>Clavier documenté</span>
+      </p>
       <p className="page-description">
         Cinq primitives implémentées et testées sur les quinze prévues pour la 1.0. Chaque page
         contient une démo réelle qui utilise le package du monorepo, le code à copier, les props, le
@@ -23,12 +31,13 @@ export default function ComponentsPage() {
         jamais au package.
       </p>
       <div className="component-list">
-        {components.map((component) => (
+        {components.map((component, index) => (
           <Link
             key={component.slug}
             href={`/components/${component.slug}`}
             className="component-row"
           >
+            <span className="component-index">{String(index + 1).padStart(2, '0')}</span>
             <span className="component-name">
               {component.name} <span className="alpha-tag">{component.status}</span>
             </span>
