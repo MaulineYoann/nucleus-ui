@@ -72,6 +72,11 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="site-footer">
+      <div className="wrap">
+        <p className="footer-wordmark" aria-hidden>
+          Nucleus<em>.</em>UI
+        </p>
+      </div>
       <div className="wrap footer-inner">
         <div>
           <strong style={{ color: 'var(--ink)' }}>Nucleus UI</strong> — branche ton design, garde un
