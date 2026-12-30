@@ -5,11 +5,7 @@
 
 Accessible headless React components, composable and type-safe. No styles imposed.
 
-**[Live demo](https://nucleus-ui-eosin.vercel.app)** — deployed documentation with interactive component examples.
-
-![Nucleus UI documentation home page](docs/screenshots/home.png)
-
-![Nucleus UI Button component page](docs/screenshots/button.png)
+**Live demo:** https://nucleus-ui-eosin.vercel.app
 
 > **Status: alpha development.** The first components are implemented and tested, APIs may still change, and the package is **not published on npm yet**. Renamed from NOVA UI to Nucleus UI on 2026-12-29, before the first alpha release.
 
@@ -72,17 +68,17 @@ nucleus-ui/
     docs/           Next.js documentation and live component demos
   packages/
     react/          @nucleus-ui/react — the component library
-  specs/            Full design dossier (vision, architecture, accessibility, tests…)
+  specs/            Frozen design dossier from 2026-12-29 (vision, architecture, accessibility, tests…)
   .github/          CI workflow
 ```
 
-The documentation site lives in [`apps/docs`](./apps/docs): a landing page plus one interactive page per implemented component, with copyable code, props, keyboard behaviour, accessibility notes and alpha limits. It consumes `@nucleus-ui/react` from the workspace. The documentation is deployed at https://nucleus-ui-eosin.vercel.app.
+The documentation site lives in [`apps/docs`](./apps/docs): a landing page plus one interactive page per implemented component, with copyable code, props, keyboard behaviour, accessibility notes and alpha limits. It consumes `@nucleus-ui/react` from the workspace. It is deployed at https://nucleus-ui-eosin.vercel.app.
 
-The full specification dossier lives in [`specs/`](./specs/README.md): vision, monorepo architecture, API and TypeScript conventions, accessibility strategy, component sheets, testing, documentation, npm distribution, CI/CD, roadmap and risks.
+The specification dossier in [`specs/`](./specs/README.md) is frozen as of 2026-12-29 and kept as a record of the initial design decisions. It is no longer updated alongside the code: the typed source and the deployed documentation are the source of truth.
 
 ## Local development
 
-Requirement: Node.js 24 or newer, pnpm via Corepack or `npx`.
+Requirement: Node.js 22.12 or newer, pnpm via Corepack or `npx`.
 
 ```bash
 pnpm install
@@ -91,7 +87,6 @@ pnpm typecheck
 pnpm test
 pnpm build        # builds the package, then the documentation site
 pnpm docs:dev     # builds the package, then starts the docs locally
-pnpm docs:build   # production build of the documentation site
 ```
 
 ## Roadmap
