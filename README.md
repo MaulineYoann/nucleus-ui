@@ -100,7 +100,7 @@ pnpm docs:build   # production build of the documentation site
 2. Accordion and Tabs.
 3. Tooltip, Popover, Dialog, AlertDialog.
 4. Limited Select, last and only if accessibility tests hold.
-5. Consumer test on the packed tarball, React 18/19 CI matrix, Changesets, deploy the documentation site.
+5. Consumer test on the packed tarball, React 18/19 CI matrix, Changesets.
 6. Alpha, then beta, then 1.0 with 15 components. The npm scope `@nucleus-ui` still needs to be secured before the public alpha.
 
 ## Contributing
