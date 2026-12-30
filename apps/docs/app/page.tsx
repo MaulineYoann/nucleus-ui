@@ -167,7 +167,7 @@ export default function HomePage() {
               >
                 <span className="component-index">{String(index + 1).padStart(2, '0')}</span>
                 <span className="component-name">
-                  {component.name} <span className="alpha-tag">{component.status}</span>
+                  {component.name} <span className="alpha-tag">Alpha</span>
                 </span>
                 <p className="component-tagline">{component.tagline}</p>
                 <ArrowRight className="component-arrow" size={20} aria-hidden />
