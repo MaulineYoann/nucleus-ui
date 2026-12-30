@@ -1,0 +1,19 @@
+name: Fix screenshot
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture Button page
+        run: google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1440,1000 --virtual-time-budget=8000 --screenshot=docs/screenshots/button.png https://nucleus-ui-eosin.vercel.app/components/button
+      - name: Commit screenshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/button.png
+          git diff --cached --quiet || git commit -m "docs: fix Button screenshot"
+          git push
