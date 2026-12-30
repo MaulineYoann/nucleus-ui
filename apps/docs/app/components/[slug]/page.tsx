@@ -36,12 +36,12 @@ export default async function ComponentPage({ params }: { params: Promise<{ slug
         <Link href="/">Accueil</Link> / <Link href="/components">Composants</Link> / {doc.name}
       </p>
       <h1>
-        {doc.name} <span className="alpha-tag">{doc.status}</span>
+        {doc.name} <span className="alpha-tag">Alpha</span>
       </h1>
       <p className="page-tagline">{doc.tagline}</p>
       <p className="page-meta">
         <span>
-          Statut <strong>{doc.status}</strong>
+          Statut <strong>Alpha</strong>
         </span>
         <span>
           Index {String(index + 1).padStart(2, '0')} / {String(components.length).padStart(2, '0')}
