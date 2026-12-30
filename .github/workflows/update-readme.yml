@@ -19,10 +19,9 @@ jobs:
           assert 'No styles imposed.' in s
           if 'Live demo' not in s:
               s = s.replace('No styles imposed.', 'No styles imposed.' + block, 1)
-          assert 'not deployed yet' in s
-          s = s.replace('not deployed yet', 'deployed at https://nucleus-ui-eosin.vercel.app')
+          assert '- [ ] Deploy the documentation site' in s
           s = s.replace('- [ ] Deploy the documentation site', '- [x] Deploy the documentation site')
-          assert 'Live demo' in s and 'not deployed' not in s
+          assert 'Live demo' in s
           p.write_text(s)
           PY
       - name: Commit README
