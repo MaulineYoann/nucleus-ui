@@ -5,6 +5,12 @@
 
 Accessible headless React components, composable and type-safe. No styles imposed.
 
+**[Live demo](https://nucleus-ui-eosin.vercel.app)** — deployed documentation with interactive component examples.
+
+![Nucleus UI documentation home page](docs/screenshots/home.png)
+
+![Nucleus UI Button component page](docs/screenshots/button.png)
+
 > **Status: alpha development.** The first components are implemented and tested, APIs may still change, and the package is **not published on npm yet**. Renamed from NOVA UI to Nucleus UI on 2026-12-29, before the first alpha release.
 
 Nucleus UI provides the interface behaviour developers rebuild badly under pressure: focus management, keyboard interaction, states, overlays, form semantics and predictable composable APIs. It does not impose a visual design system or a CSS framework. You bring your own styles.
@@ -70,7 +76,7 @@ nucleus-ui/
   .github/          CI workflow
 ```
 
-The documentation site lives in [`apps/docs`](./apps/docs): a landing page plus one interactive page per implemented component, with copyable code, props, keyboard behaviour, accessibility notes and alpha limits. It consumes `@nucleus-ui/react` from the workspace. It is not deployed online yet.
+The documentation site lives in [`apps/docs`](./apps/docs): a landing page plus one interactive page per implemented component, with copyable code, props, keyboard behaviour, accessibility notes and alpha limits. It consumes `@nucleus-ui/react` from the workspace. The documentation is deployed at https://nucleus-ui-eosin.vercel.app.
 
 The full specification dossier lives in [`specs/`](./specs/README.md): vision, monorepo architecture, API and TypeScript conventions, accessibility strategy, component sheets, testing, documentation, npm distribution, CI/CD, roadmap and risks.
 
