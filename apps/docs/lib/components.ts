@@ -5,7 +5,6 @@ export type ComponentDoc = {
   name: string
   tagline: string
   description: string
-  status: 'Alpha'
   code: string
   props: PropRow[]
   accessibility: string[]
@@ -22,7 +21,6 @@ export const components: ComponentDoc[] = [
     tagline: 'Une action, ou un lien. Jamais une div déguisée.',
     description:
       'Un vrai bouton HTML par défaut, un vrai lien avec as="a". Nucleus UI gère la sémantique et l’état désactivé, votre produit garde le style.',
-    status: 'Alpha',
     code: `import { Button } from '@nucleus-ui/react'
 
 export function Example() {
@@ -90,7 +88,6 @@ export function Example() {
     tagline: 'Le champ natif, avec un état invalide propre.',
     description:
       'Un vrai input HTML, contrôlé ou non contrôlé comme React l’attend. La prop invalid pose aria-invalid et data-invalid, sans réinventer le navigateur.',
-    status: 'Alpha',
     code: `import { Input } from '@nucleus-ui/react'
 
 export function Example({ error }: { error?: string }) {
@@ -159,7 +156,6 @@ export function Example({ error }: { error?: string }) {
     tagline: 'Plusieurs lignes, même contrat que Input.',
     description:
       'Un textarea natif avec la même logique d’état que Input : invalid, disabled, readOnly, required et attributs data-* pour styler sans deviner.',
-    status: 'Alpha',
     code: `import { Textarea } from '@nucleus-ui/react'
 
 export function Example() {
@@ -226,7 +222,6 @@ export function Example() {
     tagline: 'Une image, un fallback, aucun trou dans l’interface.',
     description:
       'Root, Image et Fallback composables. Si l’image charge lentement ou échoue, les initiales prennent le relais, avec un délai pour éviter le clignotement.',
-    status: 'Alpha',
     code: `import { Avatar } from '@nucleus-ui/react'
 
 export function Example() {
@@ -278,7 +273,6 @@ export function Example() {
     tagline: 'Afficher ou masquer, avec aria-expanded juste.',
     description:
       'Root, Trigger et Content. Contrôlé ou non contrôlé, contenu fermé réellement caché, aria-expanded et aria-controls toujours cohérents.',
-    status: 'Alpha',
     code: `import { Collapsible } from '@nucleus-ui/react'
 
 export function Example() {
