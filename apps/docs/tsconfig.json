@@ -1,16 +1,16 @@
 {
   "compilerOptions": {
     "allowJs": true,
-    "declaration": false,
-    "declarationMap": false,
     "incremental": true,
     "noEmit": true,
     "paths": {
-      "@/*": ["./*"],
-      "@nucleus-ui/react": ["../../packages/react/src/index.ts"]
+      "@/*": ["./*"]
     },
-    "plugins": [{ "name": "next" }],
-    "sourceMap": false
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
   },
   "exclude": ["node_modules"],
   "extends": "../../tsconfig.base.json",
