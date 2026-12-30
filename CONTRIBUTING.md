@@ -4,7 +4,7 @@ Thanks for your interest in Nucleus UI. Contributions are welcome from the alpha
 
 ## Before you start
 
-- Read the specifications in [`specs/`](./specs/README.md), especially decisions, API conventions and accessibility.
+- Read the frozen design dossier in [`specs/`](./specs/README.md) for the initial decisions, API conventions and accessibility strategy. It is not updated with the code: when it disagrees with the typed source or the deployed documentation, those win.
 - Open an issue before large changes, new components or API changes.
 - Keep the library headless: no imposed visual styles, no required CSS framework.
 - Keep runtime dependencies at zero unless a change is explicitly discussed and justified.
@@ -23,7 +23,7 @@ Thanks for your interest in Nucleus UI. Contributions are welcome from the alpha
 - Keep pull requests focused.
 - Explain the problem, the change and the accessibility impact.
 - Add or update tests.
-- Add a changeset when the change affects the public package.
+- Describe the user-facing change in the pull request. Changesets is planned before the public alpha but is not installed yet, so there is no changeset file to add for now.
 - Update documentation when public behavior changes.
 
 ## Reporting accessibility issues

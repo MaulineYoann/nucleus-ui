@@ -8,7 +8,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from 'react'
-import { useControllableState } from '../../hooks/useControllableState'
+import { useControllableState } from '../../hooks/useControllableState.js'
 
 interface CollapsibleContextValue {
   open: boolean

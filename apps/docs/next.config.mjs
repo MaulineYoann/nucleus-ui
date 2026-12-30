@@ -1,6 +1,4 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  transpilePackages: ['@nucleus-ui/react'],
-}
+const nextConfig = {}
 
 export default nextConfig
